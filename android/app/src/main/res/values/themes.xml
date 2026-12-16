@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FamilyUpiGuard" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#0F766E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">#F8FAFC</item>
+        <item name="colorOnSurface">#0F172A</item>
+    </style>
+
+    <style name="Theme.FamilyUpiGuard.Overlay" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#990F172A</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">#881337</item>
+        <item name="android:navigationBarColor">#0F172A</item>
+    </style>
+</resources>

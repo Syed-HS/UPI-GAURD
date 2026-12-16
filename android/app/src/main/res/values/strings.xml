@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Family UPI Guard</string>
+    <string name="accessibility_service_label">Family UPI Guard Accessibility</string>
+    <string name="accessibility_service_description">Monitors UPI payment screens on GPay, PhonePe, and Paytm to enforce the family spending limit.</string>
+    <string name="notification_listener_label">Family UPI Guard Notifications</string>
+    <string name="blocked_headline">Increased limit, please call your bank</string>
+    <string name="acknowledge_close">Acknowledge / Close</string>
+</resources>
